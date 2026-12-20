@@ -348,6 +348,14 @@ They are commonly used in Python documentation::
         :returns: A message (just for me, of course).
         """
 
+A field list in the body of a document is rendered like this:
+
+:Release: 1.2.3
+:Date: Jan 01, 2025
+:Authors: A long list of authors which is long enough that it may need to wrap
+   onto multiple lines, to check that the field names and their bodies stay
+   aligned with one another.
+
 Sphinx extends standard docutils behavior and intercepts field lists specified
 at the beginning of documents.  Refer to field lists in the Sphinx documentation for more
 information.
