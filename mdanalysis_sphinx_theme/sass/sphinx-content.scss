@@ -286,6 +286,28 @@ dl.citation {
 }
 
 
+// Field lists
+// sphinx_rtd_theme lays out field lists as a two-column grid and only resets
+// the bottom margin of the cells. Without also resetting the top margins
+// (from the generic dd and p rules above), the field bodies end up vertically
+// offset from their field names.
+dl.field-list {
+  > dt,
+  > dd {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  > dd {
+    > :first-child {
+      margin-top: 0;
+    }
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+
 // Unset Bulma .file class in .content
 .file {
   align-items: unset;
